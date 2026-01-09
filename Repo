@@ -1,0 +1,43 @@
+class InternalMarksResult {
+    public static void main(String[] args) {
+
+        // Student details
+        String name = "Chandu";
+        int rollNo = 101;
+
+        // Internal marks
+        int java = 75;
+        int dbms = 68;
+        int os = 72;
+        int cn = 60;
+        int se = 70;
+
+        int total = java + dbms + os + cn + se;
+        double average = total / 5.0;
+
+        String result;
+        if (average >= 50) {
+            result = "PASS";
+        } else {
+            result = "FAIL";
+        }
+
+        // Display in tabular form
+        System.out.println("----------------------------------------------------");
+        System.out.println("Name     : " + name);
+        System.out.println("Roll No  : " + rollNo);
+        System.out.println("----------------------------------------------------");
+        System.out.println("Subject\t\tMarks");
+        System.out.println("----------------------------------------------------");
+        System.out.println("Java\t\t" + java);
+        System.out.println("DBMS\t\t" + dbms);
+        System.out.println("OS\t\t" + os);
+        System.out.println("CN\t\t" + cn);
+        System.out.println("SE\t\t" + se);
+        System.out.println("----------------------------------------------------");
+        System.out.println("Total\t\t" + total);
+        System.out.println("Average\t\t" + average);
+        System.out.println("Result\t\t" + result);
+        System.out.println("----------------------------------------------------");
+    }
+}
